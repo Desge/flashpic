@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+  <title id="title">FlashPic image optimization workflow</title>
+  <desc id="desc">A compact preview showing an image upload moving through compression and download results.</desc>
+  <rect width="560" height="360" rx="8" fill="#f8fafc"/>
+  <rect x="24" y="24" width="512" height="312" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="48" y="56" width="190" height="150" rx="8" fill="#e2e8f0"/>
+  <path d="M68 178l42-46 31 34 24-27 48 39H68z" fill="#22c55e"/>
+  <circle cx="190" cy="88" r="16" fill="#f59e0b"/>
+  <rect x="270" y="66" width="230" height="18" rx="4" fill="#0f172a"/>
+  <rect x="270" y="100" width="180" height="12" rx="4" fill="#64748b"/>
+  <rect x="270" y="128" width="210" height="12" rx="4" fill="#94a3b8"/>
+  <rect x="270" y="168" width="130" height="42" rx="6" fill="#0f766e"/>
+  <rect x="414" y="168" width="86" height="42" rx="6" fill="#e2e8f0"/>
+  <rect x="48" y="240" width="452" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="68" y="260" width="132" height="12" rx="4" fill="#334155"/>
+  <rect x="230" y="260" width="74" height="12" rx="4" fill="#64748b"/>
+  <rect x="330" y="260" width="88" height="12" rx="4" fill="#22c55e"/>
+  <rect x="440" y="252" width="36" height="28" rx="6" fill="#0f172a"/>
+</svg>
