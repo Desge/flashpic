@@ -325,7 +325,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Compress Image Online - Free Fast Image Compressor | FlashPic",
+        title: "Compress Image Online - Free Image Compressor | FlashPic",
         description: "Compress JPG, PNG, and WebP images online for free. FlashPic reduces image file size directly in your browser.",
         h1: "Compress Image Online",
         kicker: "Free image compressor",
@@ -353,7 +353,7 @@ const localeCopy = {
         ]
       },
       compressTarget: {
-        title: "Compress Image to {size} Online - Free Image Compressor | FlashPic",
+        title: "Compress Image to {size} Online - Free Tool | FlashPic",
         description: "Compress images to {size} online for free. Resize and optimize JPG, PNG, or WebP files in your browser.",
         h1: "Compress Image to {size}",
         kicker: "Target size compressor",
@@ -409,7 +409,7 @@ const localeCopy = {
         ]
       },
       pngToJpg: {
-        title: "PNG to JPG Converter Online - Free Image Converter | FlashPic",
+        title: "PNG to JPG Converter Online - Free Tool | FlashPic",
         description: "Convert PNG images to JPG online. FlashPic creates JPEG files in your browser with a clean white background.",
         h1: "PNG to JPG Converter",
         kicker: "Free image converter",
@@ -554,7 +554,7 @@ const localeCopy = {
     },
     home: {
       title: "FlashPic - 免费高速在线图片工具",
-      description: "使用 FlashPic 的浏览器端图片工具，免费压缩、转换、调整尺寸并移除图片元数据。",
+      description: "使用 FlashPic 免费在线图片工具，直接在浏览器中压缩 JPG/PNG/WebP、按 100KB/200KB 压缩、转换格式、调整尺寸并移除 EXIF 元数据，无需上传，支持批量下载 ZIP。",
       eyebrow: "免费在线图片工具",
       h1: "直接在浏览器中压缩、转换和调整图片尺寸。",
       body: "FlashPic 可以帮你减小文件体积、转换格式、限制尺寸并清理元数据，无需注册、无需安装，也不保存你处理的图片。",
@@ -925,7 +925,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Comprimir imagen online - Compresor gratis y rapido | FlashPic",
+        title: "Comprimir imagen online - Compresor gratis | FlashPic",
         description: "Comprime imagenes JPG, PNG y WebP online gratis. FlashPic reduce el peso directamente en tu navegador.",
         h1: "Comprimir imagen online",
         kicker: "Compresor de imagen gratis",
@@ -953,7 +953,7 @@ const localeCopy = {
         ]
       },
       compressTarget: {
-        title: "Comprimir imagen a {size} online - Compresor gratis | FlashPic",
+        title: "Comprimir imagen a {size} online - Gratis | FlashPic",
         description: "Comprime imagenes a {size} online gratis. Optimiza JPG, PNG o WebP en tu navegador.",
         h1: "Comprimir imagen a {size}",
         kicker: "Compresor por tamano",
@@ -1061,7 +1061,7 @@ const localeCopy = {
         ]
       },
       exif: {
-        title: "Quitar datos EXIF online - Herramienta de privacidad gratis | FlashPic",
+        title: "Quitar datos EXIF online - Privacidad gratis | FlashPic",
         description: "Elimina metadatos EXIF online. Limpia ubicacion, camara y otros metadatos en JPG, PNG y WebP.",
         h1: "Quitar datos EXIF online",
         kicker: "Herramienta de privacidad",
@@ -1213,7 +1213,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Compresser une image en ligne - Compresseur gratuit et rapide | FlashPic",
+        title: "Compresser une image en ligne - Gratuit | FlashPic",
         description: "Compressez des images JPG, PNG et WebP gratuitement en ligne. FlashPic reduit la taille des fichiers directement dans votre navigateur.",
         h1: "Compresser une image en ligne",
         kicker: "Compresseur d'image gratuit",
@@ -1269,7 +1269,7 @@ const localeCopy = {
         ]
       },
       jpgToWebp: {
-        title: "Convertisseur JPG vers WebP en ligne - Gratuit et rapide | FlashPic",
+        title: "Convertir JPG en WebP en ligne - Gratuit | FlashPic",
         description: "Convertissez JPG en WebP gratuitement en ligne. Creez des fichiers plus modernes et plus legers dans votre navigateur.",
         h1: "Convertisseur JPG vers WebP",
         kicker: "Convertisseur d'image gratuit",
@@ -1309,7 +1309,7 @@ const localeCopy = {
         ]
       },
       webpToJpg: {
-        title: "Convertisseur WebP vers JPG en ligne - Gratuit et rapide | FlashPic",
+        title: "Convertir WebP en JPG en ligne - Gratuit | FlashPic",
         description: "Convertissez WebP en JPG gratuitement en ligne. Creez des fichiers JPEG a partir de WebP dans votre navigateur.",
         h1: "Convertisseur WebP vers JPG",
         kicker: "Convertisseur d'image gratuit",
@@ -1349,7 +1349,7 @@ const localeCopy = {
         ]
       },
       exif: {
-        title: "Supprimer les donnees EXIF en ligne - Outil de confidentialite gratuit | FlashPic",
+        title: "Supprimer EXIF en ligne - Outil gratuit | FlashPic",
         description: "Supprimez les metadonnees EXIF en ligne. Nettoyez les informations de localisation, d'appareil et autres dans JPG, PNG et WebP.",
         h1: "Supprimer les donnees EXIF en ligne",
         kicker: "Outil de confidentialite",
@@ -1501,7 +1501,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Bild online komprimieren - Kostenloser schneller Bildkompressor | FlashPic",
+        title: "Bild online komprimieren - Kostenlos | FlashPic",
         description: "Komprimiere JPG-, PNG- und WebP-Bilder kostenlos online. FlashPic reduziert die Dateigrosse direkt im Browser.",
         h1: "Bild online komprimieren",
         kicker: "Kostenloser Bildkompressor",
@@ -1557,7 +1557,7 @@ const localeCopy = {
         ]
       },
       jpgToWebp: {
-        title: "JPG zu WebP Konverter online - Kostenlos und schnell | FlashPic",
+        title: "JPG in WebP umwandeln online - Kostenlos | FlashPic",
         description: "Konvertiere JPG kostenlos online in WebP. Erzeuge moderne kleinere Bilddateien direkt im Browser.",
         h1: "JPG zu WebP Konverter",
         kicker: "Kostenloser Bildkonverter",
@@ -1597,7 +1597,7 @@ const localeCopy = {
         ]
       },
       webpToJpg: {
-        title: "WebP zu JPG Konverter online - Kostenlos und schnell | FlashPic",
+        title: "WebP in JPG umwandeln online - Kostenlos | FlashPic",
         description: "Konvertiere WebP kostenlos online in JPG. Erstelle JPEG-Dateien aus WebP direkt im Browser.",
         h1: "WebP zu JPG Konverter",
         kicker: "Kostenloser Bildkonverter",
@@ -1637,7 +1637,7 @@ const localeCopy = {
         ]
       },
       exif: {
-        title: "EXIF-Daten online entfernen - Kostenloses Datenschutz-Tool | FlashPic",
+        title: "EXIF-Daten online entfernen - Kostenlos | FlashPic",
         description: "Entferne EXIF-Metadaten online. Bereinige Standort-, Kamera- und andere Daten aus JPG, PNG und WebP.",
         h1: "EXIF-Daten online entfernen",
         kicker: "Datenschutz-Tool",
@@ -1789,7 +1789,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Comprimir imagem online - Compressor gratis e rapido | FlashPic",
+        title: "Comprimir imagem online - Gratis e rapido | FlashPic",
         description: "Comprima imagens JPG, PNG e WebP online gratis. O FlashPic reduz o tamanho do arquivo direto no navegador.",
         h1: "Comprimir imagem online",
         kicker: "Compressor de imagem gratis",
@@ -1909,7 +1909,7 @@ const localeCopy = {
         ]
       },
       exif: {
-        title: "Remover dados EXIF online - Ferramenta gratuita de privacidade | FlashPic",
+        title: "Remover dados EXIF online - Privacidade | FlashPic",
         description: "Remova metadados EXIF online. Limpe localizacao, camera e outros dados de JPG, PNG e WebP.",
         h1: "Remover dados EXIF online",
         kicker: "Ferramenta de privacidade",
@@ -2505,7 +2505,7 @@ const localeCopy = {
       removeExif: "Удалить EXIF"
     },
     home: {
-      title: "FlashPic - Быстрые бесплатные онлайн-инструменты для изображений",
+      title: "FlashPic - Бесплатные онлайн-инструменты для фото",
       description: "Сжимайте, конвертируйте, меняйте размер и удаляйте метаданные изображений с бесплатными браузерными инструментами FlashPic.",
       eyebrow: "Бесплатные онлайн-инструменты для изображений",
       h1: "Сжимайте, конвертируйте и меняйте размер изображений прямо в браузере.",
@@ -2605,7 +2605,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Сжать изображение онлайн - Быстрый бесплатный компрессор | FlashPic",
+        title: "Сжать изображение онлайн - Бесплатно | FlashPic",
         description: "Сжимайте JPG, PNG и WebP бесплатно онлайн. FlashPic уменьшает размер изображения прямо в браузере.",
         h1: "Сжать изображение онлайн",
         kicker: "Бесплатный компрессор изображений",
@@ -2725,7 +2725,7 @@ const localeCopy = {
         ]
       },
       exif: {
-        title: "Удалить EXIF онлайн - Бесплатный инструмент приватности | FlashPic",
+        title: "Удалить EXIF онлайн - Приватность | FlashPic",
         description: "Удаляйте EXIF-метаданные онлайн. Очищайте данные о местоположении, камере и другое в JPG, PNG и WebP.",
         h1: "Удалить EXIF онлайн",
         kicker: "Инструмент приватности",
@@ -3149,7 +3149,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "इमेज को ऑनलाइन compress करें - मुफ्त और तेज़ image compressor | FlashPic",
+        title: "इमेज ऑनलाइन compress करें - मुफ्त tool | FlashPic",
         description: "JPG, PNG और WebP images को मुफ्त में ऑनलाइन compress करें। FlashPic browser में ही file size कम करता है।",
         h1: "इमेज को ऑनलाइन compress करें",
         kicker: "मुफ्त image compressor",
@@ -3169,7 +3169,7 @@ const localeCopy = {
         ]
       },
       compressTarget: {
-        title: "इमेज को {size} तक compress करें - मुफ्त ऑनलाइन tool | FlashPic",
+        title: "इमेज {size} तक compress करें - मुफ्त tool | FlashPic",
         description: "Images को {size} तक मुफ्त ऑनलाइन compress करें। JPG, PNG और WebP files को browser में optimize करें।",
         h1: "इमेज को {size} तक compress करें",
         kicker: "target size compressor",
@@ -3421,7 +3421,7 @@ const localeCopy = {
     },
     tools: {
       compressGeneral: {
-        title: "Kompres gambar online - Kompresor gratis dan cepat | FlashPic",
+        title: "Kompres gambar online - Gratis & cepat | FlashPic",
         description: "Kompres gambar JPG, PNG, dan WebP secara gratis online. FlashPic mengecilkan ukuran file langsung di browser.",
         h1: "Kompres gambar online",
         kicker: "Kompresor gambar gratis",

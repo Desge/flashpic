@@ -1,0 +1,35 @@
+# FlashPic
+
+> Free, browser-based image utility site (12 locales × 9 pages = 108 static URLs) for compressing, converting, resizing, and cleaning common EXIF metadata from JPG, PNG, and WebP images.
+
+All supported image files are processed locally inside the user's browser with no account, no installation, and no server-side upload or storage. Batch processing supports up to 20 files per queue (up to 18 MB per file) with individual downloads or a single ZIP archive.
+
+## Core Tools (English)
+- [Home](https://www.flashpic.top/): Compress, convert, resize, and remove image metadata with free browser-based image tools from FlashPic.
+- [Compress Image Online](https://www.flashpic.top/compress-image): Compress JPG, PNG, and WebP images online for free. FlashPic reduces image file size directly in your browser.
+- [Compress Image to 100KB](https://www.flashpic.top/compress-image-to-100kb): Compress images to 100KB online for free. Resize and optimize JPG, PNG, or WebP files in your browser.
+- [Compress Image to 200KB](https://www.flashpic.top/compress-image-to-200kb): Compress images to 200KB online for free. Resize and optimize JPG, PNG, or WebP files in your browser.
+- [JPG to WebP Converter](https://www.flashpic.top/jpg-to-webp): Convert JPG images to WebP online for free. Create modern smaller image files directly in your browser.
+- [PNG to JPG Converter](https://www.flashpic.top/png-to-jpg): Convert PNG images to JPG online. FlashPic creates JPEG files in your browser with a clean white background.
+- [WebP to JPG Converter](https://www.flashpic.top/webp-to-jpg): Convert WebP images to JPG online for free. Create JPEG files from WebP images in your browser.
+- [Resize Image Online](https://www.flashpic.top/resize-image): Resize images online for free. Fit JPG, PNG, and WebP files within custom width and height limits.
+- [Remove EXIF Data Online](https://www.flashpic.top/remove-exif): Remove EXIF metadata from images online. Clean location, camera, and metadata from JPG, PNG, and WebP files.
+
+## Supported Locales (12)
+- [English (English)](https://www.flashpic.top/): `en-US`
+- [Chinese (Simplified) (简体中文)](https://www.flashpic.top/zh-cn): `zh-CN`
+- [Spanish (Español)](https://www.flashpic.top/es-es): `es-ES`
+- [French (Français)](https://www.flashpic.top/fr-fr): `fr-FR`
+- [German (Deutsch)](https://www.flashpic.top/de-de): `de-DE`
+- [Portuguese (Brazil) (Português (Brasil))](https://www.flashpic.top/pt-br): `pt-BR`
+- [Japanese (日本語)](https://www.flashpic.top/ja-jp): `ja-JP`
+- [Korean (한국어)](https://www.flashpic.top/ko-kr): `ko-KR`
+- [Russian (Русский)](https://www.flashpic.top/ru-ru): `ru-RU`
+- [Arabic (العربية)](https://www.flashpic.top/ar-sa): `ar-SA` (RTL)
+- [Hindi (हिन्दी)](https://www.flashpic.top/hi-in): `hi-IN`
+- [Indonesian (Bahasa Indonesia)](https://www.flashpic.top/id-id): `id-ID`
+
+## Full Index & Machine-Readable Files
+- [llms-full.txt](https://www.flashpic.top/llms-full.txt): Full tool specifications, workflow/FAQ details, privacy notes, and all 108 localized URLs
+- [sitemap.xml](https://www.flashpic.top/sitemap.xml): XML sitemap with hreflang alternates for all 108 canonical URLs
+- [robots.txt](https://www.flashpic.top/robots.txt): Crawler directives

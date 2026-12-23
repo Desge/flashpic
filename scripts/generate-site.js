@@ -771,4 +771,127 @@ ${sitemapEntries
 `
 );
 
+// 生成面向 AI 检索的 llms.txt 与 llms-full.txt（仅描述站内真实已实现的功能与 URL）
+function buildLlmsTxt() {
+  const englishTools = buildLocalizedTools(defaultLocale);
+  const homeUrl = buildAbsoluteUrl(buildPagePath(defaultLocale));
+  const toolLines = englishTools.map(
+    (tool) => `- [${tool.h1}](${buildAbsoluteUrl(buildPagePath(defaultLocale, tool.slug))}): ${tool.description}`
+  );
+  const localeLines = locales.map(
+    (locale) =>
+      `- [${locale.label} (${locale.nativeLabel})](${buildAbsoluteUrl(buildPagePath(locale.code))}): \`${locale.hreflang}\`${locale.dir === "rtl" ? " (RTL)" : ""}`
+  );
+
+  return `# ${site.name}
+
+> Free, browser-based image utility site (${locales.length} locales × ${baseTools.length + 1} pages = ${generatedPageCount} static URLs) for compressing, converting, resizing, and cleaning common EXIF metadata from JPG, PNG, and WebP images.
+
+All supported image files are processed locally inside the user's browser with no account, no installation, and no server-side upload or storage. Batch processing supports up to 20 files per queue (up to 18 MB per file) with individual downloads or a single ZIP archive.
+
+## Core Tools (English)
+- [Home](${homeUrl}): ${getDictionary(defaultLocale).home.description}
+${toolLines.join("\n")}
+
+## Supported Locales (${locales.length})
+${localeLines.join("\n")}
+
+## Full Index & Machine-Readable Files
+- [llms-full.txt](${buildAbsoluteUrl("/llms-full.txt")}): Full tool specifications, workflow/FAQ details, privacy notes, and all ${generatedPageCount} localized URLs
+- [sitemap.xml](${buildAbsoluteUrl("/sitemap.xml")}): XML sitemap with hreflang alternates for all ${generatedPageCount} canonical URLs
+- [robots.txt](${buildAbsoluteUrl("/robots.txt")}): Crawler directives
+`;
+}
+
+function buildLlmsFullTxt() {
+  const englishDictionary = getDictionary(defaultLocale);
+  const englishTools = buildLocalizedTools(defaultLocale);
+
+  const toolSections = englishTools.map((tool) => {
+    const url = buildAbsoluteUrl(buildPagePath(defaultLocale, tool.slug));
+    const benefits = tool.benefits.map((item) => `- ${item}`).join("\n");
+    const steps = tool.steps.map((item, idx) => `${idx + 1}. ${item}`).join("\n");
+    const faq = tool.faq.map((item) => `- **Q:** ${item.question}\n  **A:** ${item.answer}`).join("\n");
+    return `### ${tool.h1}
+- URL: ${url}
+- Slug: \`${tool.slug}\`
+- Mode: \`${tool.mode}\`
+- Accepted MIME types: \`${tool.accept}\`
+- Output format: \`${tool.outputFormat}\`${tool.targetBytes ? `\n- Target size: ${Math.round(tool.targetBytes / 1024)} KB (${tool.targetBytes} bytes)` : ""}
+- Summary: ${tool.intro}
+
+Benefits:
+${benefits}
+
+Steps:
+${steps}
+
+FAQ:
+${faq}`;
+  });
+
+  const homeFaq = englishDictionary.home.faq
+    .map((item) => `- **Q:** ${item.question}\n  **A:** ${item.answer}`)
+    .join("\n");
+
+  const localizedUrlSections = locales.map((locale) => {
+    const localeTools = buildLocalizedTools(locale.code);
+    const urls = [
+      `- [${locale.label} Home](${buildAbsoluteUrl(buildPagePath(locale.code))})`,
+      ...localeTools.map(
+        (tool) => `- [${tool.h1}](${buildAbsoluteUrl(buildPagePath(locale.code, tool.slug))})`
+      )
+    ];
+    return `### ${locale.label} (${locale.nativeLabel}, \`${locale.hreflang}\`${locale.dir === "rtl" ? ", RTL" : ""})
+${urls.join("\n")}`;
+  });
+
+  return `# ${site.name} — Full Documentation for LLMs
+
+> Canonical origin: ${site.url}
+> Coverage: ${locales.length} locales × ${baseTools.length + 1} pages (1 home page + ${baseTools.length} image tools) = ${generatedPageCount} static URLs (no trailing slashes).
+
+## Overview
+FlashPic is a static, browser-based image utility site designed for fast everyday image tasks:
+- General image compression for JPG, PNG, and WebP
+- Target-size compression to 100KB and 200KB (JPEG output, optional downscaling when needed)
+- Format conversion: JPG to WebP, PNG to JPG (white background for transparent areas), WebP to JPG (white background for transparent areas)
+- Image resizing within custom maximum width and height limits (keeps aspect ratio by default without cropping)
+- Common EXIF/metadata cleanup by re-exporting supported images through the browser canvas
+
+## Privacy & Processing Model
+- **Local browser processing**: Supported images are processed directly in the user's browser.
+- **No server storage**: FlashPic does not upload or store user image files on a server.
+- **No account or install required**: All tools run directly in a modern browser with JavaScript enabled.
+- **Metadata note**: The EXIF cleanup tool removes common embedded metadata for supported formats via browser canvas re-export. For highly sensitive files, users should verify output with a dedicated metadata inspector.
+
+## Supported Formats & Limits
+- Supported formats: JPG (\`image/jpeg\`), PNG (\`image/png\`), WebP (\`image/webp\`)
+- Batch queue limit: Up to 20 files per batch
+- Maximum file size: 18 MB per file
+- Downloads: Individual processed files or a combined ZIP archive
+
+## Tool Details (English)
+
+${toolSections.join("\n\n")}
+
+## General FAQ
+
+${homeFaq}
+
+## All Canonical Localized URLs (${generatedPageCount})
+
+${localizedUrlSections.join("\n\n")}
+
+## Discovery Files
+- [llms.txt](${buildAbsoluteUrl("/llms.txt")})
+- [llms-full.txt](${buildAbsoluteUrl("/llms-full.txt")})
+- [sitemap.xml](${buildAbsoluteUrl("/sitemap.xml")})
+- [robots.txt](${buildAbsoluteUrl("/robots.txt")})
+`;
+}
+
+writePage("llms.txt", buildLlmsTxt());
+writePage("llms-full.txt", buildLlmsFullTxt());
+
 console.log(`Generated ${generatedPageCount} HTML pages across ${locales.length} locales.`);

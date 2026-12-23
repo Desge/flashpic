@@ -1,0 +1,391 @@
+# FlashPic — Full Documentation for LLMs
+
+> Canonical origin: https://www.flashpic.top
+> Coverage: 12 locales × 9 pages (1 home page + 8 image tools) = 108 static URLs (no trailing slashes).
+
+## Overview
+FlashPic is a static, browser-based image utility site designed for fast everyday image tasks:
+- General image compression for JPG, PNG, and WebP
+- Target-size compression to 100KB and 200KB (JPEG output, optional downscaling when needed)
+- Format conversion: JPG to WebP, PNG to JPG (white background for transparent areas), WebP to JPG (white background for transparent areas)
+- Image resizing within custom maximum width and height limits (keeps aspect ratio by default without cropping)
+- Common EXIF/metadata cleanup by re-exporting supported images through the browser canvas
+
+## Privacy & Processing Model
+- **Local browser processing**: Supported images are processed directly in the user's browser.
+- **No server storage**: FlashPic does not upload or store user image files on a server.
+- **No account or install required**: All tools run directly in a modern browser with JavaScript enabled.
+- **Metadata note**: The EXIF cleanup tool removes common embedded metadata for supported formats via browser canvas re-export. For highly sensitive files, users should verify output with a dedicated metadata inspector.
+
+## Supported Formats & Limits
+- Supported formats: JPG (`image/jpeg`), PNG (`image/png`), WebP (`image/webp`)
+- Batch queue limit: Up to 20 files per batch
+- Maximum file size: 18 MB per file
+- Downloads: Individual processed files or a combined ZIP archive
+
+## Tool Details (English)
+
+### Compress Image Online
+- URL: https://www.flashpic.top/compress-image
+- Slug: `compress-image`
+- Mode: `compress`
+- Accepted MIME types: `image/jpeg,image/png,image/webp`
+- Output format: `auto`
+- Summary: Reduce image file size for websites, forms, email attachments, and social posts without installing desktop software.
+
+Benefits:
+- Process up to 20 images at once
+- Choose smaller files, balanced output, or higher quality
+- Download individual files or one ZIP archive
+
+Steps:
+1. Upload or drop your JPG, PNG, or WebP images.
+2. Choose the compression level and output format.
+3. Download the optimized images after processing finishes.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** Which image formats are supported?
+  **A:** FlashPic supports common browser-readable image formats including JPG, PNG, and WebP. HEIC support is planned for a later release.
+- **Q:** Will compression reduce image quality?
+  **A:** Compression can reduce visual quality, especially at smaller file sizes. The balanced setting is designed for a practical size and quality tradeoff.
+- **Q:** Can I compress multiple images at once?
+  **A:** Yes. FlashPic supports batch processing and ZIP download for multiple results.
+
+### Compress Image to 100KB
+- URL: https://www.flashpic.top/compress-image-to-100kb
+- Slug: `compress-image-to-100kb`
+- Mode: `target-compress`
+- Accepted MIME types: `image/jpeg,image/png,image/webp`
+- Output format: `image/jpeg`
+- Target size: 100 KB (102400 bytes)
+- Summary: Create compact images for upload forms, profile photos, job applications, and documents that require a strict 100KB limit.
+
+Benefits:
+- Automatic quality search for the target size
+- Downscales very large images when needed
+- Shows before and after size for every file
+
+Steps:
+1. Upload your image files.
+2. FlashPic tries to reach 100KB while preserving visible quality.
+3. Download the compressed files or retry with fewer pixels if needed.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** Why can some images not reach exactly 100KB?
+  **A:** Very detailed or tiny target images can require stronger resizing. FlashPic gets as close as practical while keeping a usable result.
+- **Q:** Does this tool change image dimensions?
+  **A:** It may reduce dimensions only when quality compression alone cannot reach the target size.
+
+### Compress Image to 200KB
+- URL: https://www.flashpic.top/compress-image-to-200kb
+- Slug: `compress-image-to-200kb`
+- Mode: `target-compress`
+- Accepted MIME types: `image/jpeg,image/png,image/webp`
+- Output format: `image/jpeg`
+- Target size: 200 KB (204800 bytes)
+- Summary: Create compact images for upload forms, profile photos, job applications, and documents that require a strict 200KB limit.
+
+Benefits:
+- Automatic quality search for the target size
+- Downscales very large images when needed
+- Shows before and after size for every file
+
+Steps:
+1. Upload your image files.
+2. FlashPic tries to reach 200KB while preserving visible quality.
+3. Download the compressed files or retry with fewer pixels if needed.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** Why can some images not reach exactly 200KB?
+  **A:** Very detailed or tiny target images can require stronger resizing. FlashPic gets as close as practical while keeping a usable result.
+- **Q:** Does this tool change image dimensions?
+  **A:** It may reduce dimensions only when quality compression alone cannot reach the target size.
+
+### JPG to WebP Converter
+- URL: https://www.flashpic.top/jpg-to-webp
+- Slug: `jpg-to-webp`
+- Mode: `convert`
+- Accepted MIME types: `image/jpeg`
+- Output format: `image/webp`
+- Summary: Convert JPEG photos into WebP files for smaller website assets and faster page loads.
+
+Benefits:
+- Modern WebP output
+- Batch conversion support
+- No account, no install, no stored files
+
+Steps:
+1. Upload JPG or JPEG files.
+2. FlashPic converts them to WebP in your browser.
+3. Download the converted images.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** Why convert JPG to WebP?
+  **A:** WebP often creates smaller files than JPEG at similar visual quality, which can help websites load faster.
+- **Q:** Will WebP work everywhere?
+  **A:** Modern browsers support WebP. For older systems, keep a JPG fallback when compatibility is critical.
+
+### PNG to JPG Converter
+- URL: https://www.flashpic.top/png-to-jpg
+- Slug: `png-to-jpg`
+- Mode: `convert`
+- Accepted MIME types: `image/png`
+- Output format: `image/jpeg`
+- Summary: Turn PNG images into lighter JPG files for email attachments, websites, and upload forms.
+
+Benefits:
+- White background for transparent PNG areas
+- Adjusts output quality for practical file size
+- Batch conversion and ZIP download
+
+Steps:
+1. Upload PNG images.
+2. FlashPic renders them to JPG with a white background.
+3. Download the new JPEG files.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** What happens to transparent PNG areas?
+  **A:** JPG does not support transparency, so FlashPic fills transparent areas with white.
+- **Q:** Can I convert PNG to WebP instead?
+  **A:** Use the Compress Image tool and choose WebP output for smaller files with transparency support in many browsers.
+
+### WebP to JPG Converter
+- URL: https://www.flashpic.top/webp-to-jpg
+- Slug: `webp-to-jpg`
+- Mode: `convert`
+- Accepted MIME types: `image/webp`
+- Output format: `image/jpeg`
+- Summary: Create JPG files from WebP images when you need broader compatibility with older apps, forms, or editors.
+
+Benefits:
+- Fast browser-based conversion
+- White background for transparent pixels
+- Simple download controls
+
+Steps:
+1. Upload WebP files.
+2. Convert them to JPG locally.
+3. Download the JPEG results.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** Why convert WebP to JPG?
+  **A:** JPG can be easier to use with legacy apps, older upload forms, and some document workflows.
+- **Q:** Will transparency be preserved?
+  **A:** No. JPG does not support transparency, so transparent pixels are filled with white.
+
+### Resize Image Online
+- URL: https://www.flashpic.top/resize-image
+- Slug: `resize-image`
+- Mode: `resize`
+- Accepted MIME types: `image/jpeg,image/png,image/webp`
+- Output format: `auto`
+- Summary: Fit images within a custom width and height for websites, thumbnails, forms, and social media workflows.
+
+Benefits:
+- Keep aspect ratio by default
+- Works with JPG, PNG, and WebP
+- Shows output dimensions for every result
+
+Steps:
+1. Upload your image files.
+2. Set the maximum width and height.
+3. Download the resized output.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** Which image formats are supported?
+  **A:** FlashPic supports common browser-readable image formats including JPG, PNG, and WebP. HEIC support is planned for a later release.
+- **Q:** Does resizing crop my image?
+  **A:** No. The default setting fits the whole image inside the width and height limits without cropping.
+- **Q:** Can I enlarge a small image?
+  **A:** This tool is mainly designed to resize down or fit images. Enlarging may reduce sharpness.
+
+### Remove EXIF Data Online
+- URL: https://www.flashpic.top/remove-exif
+- Slug: `remove-exif`
+- Mode: `exif`
+- Accepted MIME types: `image/jpeg,image/png,image/webp`
+- Output format: `auto`
+- Summary: Clean image metadata before sharing photos online. Re-exporting through FlashPic removes most common embedded metadata.
+
+Benefits:
+- Helps remove camera and location metadata
+- Keeps the visual image content
+- Runs locally for supported browser formats
+
+Steps:
+1. Upload photos you want to clean.
+2. FlashPic re-renders each image without copying metadata.
+3. Download the cleaned files.
+
+FAQ:
+- **Q:** Are my images uploaded to a server?
+  **A:** Basic FlashPic tools run in your browser whenever possible. Your selected files are processed locally and are not stored by FlashPic.
+- **Q:** What is EXIF data?
+  **A:** EXIF data can include camera model, capture settings, timestamps, and sometimes location information.
+- **Q:** Does this guarantee every metadata field is removed?
+  **A:** The tool re-exports images through the browser canvas, which removes common metadata for supported formats. For highly sensitive files, verify the output with a dedicated metadata inspector.
+
+## General FAQ
+
+- **Q:** Is FlashPic free?
+  **A:** Yes. FlashPic is free to use for browser-based image compression, conversion, resizing, and EXIF cleanup.
+- **Q:** Does FlashPic store my images?
+  **A:** No. FlashPic processes supported images in your browser and does not upload or store your files.
+- **Q:** Can I process multiple images?
+  **A:** Yes. You can queue up to 20 images at once and download individual files or a ZIP archive.
+- **Q:** Which tool should I start with?
+  **A:** Use Compress Image for general optimization, target-size pages for upload limits, and Resize Image when dimensions matter.
+
+## All Canonical Localized URLs (108)
+
+### English (English, `en-US`)
+- [English Home](https://www.flashpic.top/)
+- [Compress Image Online](https://www.flashpic.top/compress-image)
+- [Compress Image to 100KB](https://www.flashpic.top/compress-image-to-100kb)
+- [Compress Image to 200KB](https://www.flashpic.top/compress-image-to-200kb)
+- [JPG to WebP Converter](https://www.flashpic.top/jpg-to-webp)
+- [PNG to JPG Converter](https://www.flashpic.top/png-to-jpg)
+- [WebP to JPG Converter](https://www.flashpic.top/webp-to-jpg)
+- [Resize Image Online](https://www.flashpic.top/resize-image)
+- [Remove EXIF Data Online](https://www.flashpic.top/remove-exif)
+
+### Chinese (Simplified) (简体中文, `zh-CN`)
+- [Chinese (Simplified) Home](https://www.flashpic.top/zh-cn)
+- [在线压缩图片](https://www.flashpic.top/zh-cn/compress-image)
+- [压缩图片到 100KB](https://www.flashpic.top/zh-cn/compress-image-to-100kb)
+- [压缩图片到 200KB](https://www.flashpic.top/zh-cn/compress-image-to-200kb)
+- [JPG 转 WebP](https://www.flashpic.top/zh-cn/jpg-to-webp)
+- [PNG 转 JPG](https://www.flashpic.top/zh-cn/png-to-jpg)
+- [WebP 转 JPG](https://www.flashpic.top/zh-cn/webp-to-jpg)
+- [在线调整图片尺寸](https://www.flashpic.top/zh-cn/resize-image)
+- [在线移除 EXIF 数据](https://www.flashpic.top/zh-cn/remove-exif)
+
+### Spanish (Español, `es-ES`)
+- [Spanish Home](https://www.flashpic.top/es-es)
+- [Comprimir imagen online](https://www.flashpic.top/es-es/compress-image)
+- [Comprimir imagen a 100KB](https://www.flashpic.top/es-es/compress-image-to-100kb)
+- [Comprimir imagen a 200KB](https://www.flashpic.top/es-es/compress-image-to-200kb)
+- [Convertidor JPG a WebP](https://www.flashpic.top/es-es/jpg-to-webp)
+- [Convertidor PNG a JPG](https://www.flashpic.top/es-es/png-to-jpg)
+- [Convertidor WebP a JPG](https://www.flashpic.top/es-es/webp-to-jpg)
+- [Redimensionar imagen online](https://www.flashpic.top/es-es/resize-image)
+- [Quitar datos EXIF online](https://www.flashpic.top/es-es/remove-exif)
+
+### French (Français, `fr-FR`)
+- [French Home](https://www.flashpic.top/fr-fr)
+- [Compresser une image en ligne](https://www.flashpic.top/fr-fr/compress-image)
+- [Compresser une image a 100KB](https://www.flashpic.top/fr-fr/compress-image-to-100kb)
+- [Compresser une image a 200KB](https://www.flashpic.top/fr-fr/compress-image-to-200kb)
+- [Convertisseur JPG vers WebP](https://www.flashpic.top/fr-fr/jpg-to-webp)
+- [Convertisseur PNG vers JPG](https://www.flashpic.top/fr-fr/png-to-jpg)
+- [Convertisseur WebP vers JPG](https://www.flashpic.top/fr-fr/webp-to-jpg)
+- [Redimensionner une image en ligne](https://www.flashpic.top/fr-fr/resize-image)
+- [Supprimer les donnees EXIF en ligne](https://www.flashpic.top/fr-fr/remove-exif)
+
+### German (Deutsch, `de-DE`)
+- [German Home](https://www.flashpic.top/de-de)
+- [Bild online komprimieren](https://www.flashpic.top/de-de/compress-image)
+- [Bild auf 100KB komprimieren](https://www.flashpic.top/de-de/compress-image-to-100kb)
+- [Bild auf 200KB komprimieren](https://www.flashpic.top/de-de/compress-image-to-200kb)
+- [JPG zu WebP Konverter](https://www.flashpic.top/de-de/jpg-to-webp)
+- [PNG zu JPG Konverter](https://www.flashpic.top/de-de/png-to-jpg)
+- [WebP zu JPG Konverter](https://www.flashpic.top/de-de/webp-to-jpg)
+- [Bildgrosse online andern](https://www.flashpic.top/de-de/resize-image)
+- [EXIF-Daten online entfernen](https://www.flashpic.top/de-de/remove-exif)
+
+### Portuguese (Brazil) (Português (Brasil), `pt-BR`)
+- [Portuguese (Brazil) Home](https://www.flashpic.top/pt-br)
+- [Comprimir imagem online](https://www.flashpic.top/pt-br/compress-image)
+- [Comprimir imagem para 100KB](https://www.flashpic.top/pt-br/compress-image-to-100kb)
+- [Comprimir imagem para 200KB](https://www.flashpic.top/pt-br/compress-image-to-200kb)
+- [Conversor JPG para WebP](https://www.flashpic.top/pt-br/jpg-to-webp)
+- [Conversor PNG para JPG](https://www.flashpic.top/pt-br/png-to-jpg)
+- [Conversor WebP para JPG](https://www.flashpic.top/pt-br/webp-to-jpg)
+- [Redimensionar imagem online](https://www.flashpic.top/pt-br/resize-image)
+- [Remover dados EXIF online](https://www.flashpic.top/pt-br/remove-exif)
+
+### Japanese (日本語, `ja-JP`)
+- [Japanese Home](https://www.flashpic.top/ja-jp)
+- [画像をオンラインで圧縮](https://www.flashpic.top/ja-jp/compress-image)
+- [画像を 100KB に圧縮](https://www.flashpic.top/ja-jp/compress-image-to-100kb)
+- [画像を 200KB に圧縮](https://www.flashpic.top/ja-jp/compress-image-to-200kb)
+- [JPG から WebP へ変換](https://www.flashpic.top/ja-jp/jpg-to-webp)
+- [PNG から JPG へ変換](https://www.flashpic.top/ja-jp/png-to-jpg)
+- [WebP から JPG へ変換](https://www.flashpic.top/ja-jp/webp-to-jpg)
+- [画像サイズをオンラインで変更](https://www.flashpic.top/ja-jp/resize-image)
+- [EXIF データをオンラインで削除](https://www.flashpic.top/ja-jp/remove-exif)
+
+### Korean (한국어, `ko-KR`)
+- [Korean Home](https://www.flashpic.top/ko-kr)
+- [온라인 이미지 압축](https://www.flashpic.top/ko-kr/compress-image)
+- [이미지를 100KB 로 압축](https://www.flashpic.top/ko-kr/compress-image-to-100kb)
+- [이미지를 200KB 로 압축](https://www.flashpic.top/ko-kr/compress-image-to-200kb)
+- [JPG 를 WebP 로 변환](https://www.flashpic.top/ko-kr/jpg-to-webp)
+- [PNG 를 JPG 로 변환](https://www.flashpic.top/ko-kr/png-to-jpg)
+- [WebP 를 JPG 로 변환](https://www.flashpic.top/ko-kr/webp-to-jpg)
+- [온라인 이미지 크기 조정](https://www.flashpic.top/ko-kr/resize-image)
+- [온라인 EXIF 데이터 제거](https://www.flashpic.top/ko-kr/remove-exif)
+
+### Russian (Русский, `ru-RU`)
+- [Russian Home](https://www.flashpic.top/ru-ru)
+- [Сжать изображение онлайн](https://www.flashpic.top/ru-ru/compress-image)
+- [Сжать изображение до 100KB](https://www.flashpic.top/ru-ru/compress-image-to-100kb)
+- [Сжать изображение до 200KB](https://www.flashpic.top/ru-ru/compress-image-to-200kb)
+- [Конвертер JPG в WebP](https://www.flashpic.top/ru-ru/jpg-to-webp)
+- [Конвертер PNG в JPG](https://www.flashpic.top/ru-ru/png-to-jpg)
+- [Конвертер WebP в JPG](https://www.flashpic.top/ru-ru/webp-to-jpg)
+- [Изменить размер изображения онлайн](https://www.flashpic.top/ru-ru/resize-image)
+- [Удалить EXIF онлайн](https://www.flashpic.top/ru-ru/remove-exif)
+
+### Arabic (العربية, `ar-SA`, RTL)
+- [Arabic Home](https://www.flashpic.top/ar-sa)
+- [ضغط الصور عبر الويب](https://www.flashpic.top/ar-sa/compress-image)
+- [ضغط الصورة الى 100KB](https://www.flashpic.top/ar-sa/compress-image-to-100kb)
+- [ضغط الصورة الى 200KB](https://www.flashpic.top/ar-sa/compress-image-to-200kb)
+- [تحويل JPG الى WebP](https://www.flashpic.top/ar-sa/jpg-to-webp)
+- [تحويل PNG الى JPG](https://www.flashpic.top/ar-sa/png-to-jpg)
+- [تحويل WebP الى JPG](https://www.flashpic.top/ar-sa/webp-to-jpg)
+- [تغيير مقاس الصورة عبر الويب](https://www.flashpic.top/ar-sa/resize-image)
+- [حذف بيانات EXIF عبر الويب](https://www.flashpic.top/ar-sa/remove-exif)
+
+### Hindi (हिन्दी, `hi-IN`)
+- [Hindi Home](https://www.flashpic.top/hi-in)
+- [इमेज को ऑनलाइन compress करें](https://www.flashpic.top/hi-in/compress-image)
+- [इमेज को 100KB तक compress करें](https://www.flashpic.top/hi-in/compress-image-to-100kb)
+- [इमेज को 200KB तक compress करें](https://www.flashpic.top/hi-in/compress-image-to-200kb)
+- [JPG to WebP converter](https://www.flashpic.top/hi-in/jpg-to-webp)
+- [PNG to JPG converter](https://www.flashpic.top/hi-in/png-to-jpg)
+- [WebP to JPG converter](https://www.flashpic.top/hi-in/webp-to-jpg)
+- [Image resize online](https://www.flashpic.top/hi-in/resize-image)
+- [EXIF data ऑनलाइन हटाएं](https://www.flashpic.top/hi-in/remove-exif)
+
+### Indonesian (Bahasa Indonesia, `id-ID`)
+- [Indonesian Home](https://www.flashpic.top/id-id)
+- [Kompres gambar online](https://www.flashpic.top/id-id/compress-image)
+- [Kompres gambar ke 100KB](https://www.flashpic.top/id-id/compress-image-to-100kb)
+- [Kompres gambar ke 200KB](https://www.flashpic.top/id-id/compress-image-to-200kb)
+- [Konverter JPG ke WebP](https://www.flashpic.top/id-id/jpg-to-webp)
+- [Konverter PNG ke JPG](https://www.flashpic.top/id-id/png-to-jpg)
+- [Konverter WebP ke JPG](https://www.flashpic.top/id-id/webp-to-jpg)
+- [Ubah ukuran gambar online](https://www.flashpic.top/id-id/resize-image)
+- [Hapus data EXIF online](https://www.flashpic.top/id-id/remove-exif)
+
+## Discovery Files
+- [llms.txt](https://www.flashpic.top/llms.txt)
+- [llms-full.txt](https://www.flashpic.top/llms-full.txt)
+- [sitemap.xml](https://www.flashpic.top/sitemap.xml)
+- [robots.txt](https://www.flashpic.top/robots.txt)
