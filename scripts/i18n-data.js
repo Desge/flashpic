@@ -1,6 +1,6 @@
 export const site = {
   name: "FlashPic",
-  url: "https://flashpic.top"
+  url: "https://www.flashpic.top"
 };
 
 export const defaultLocale = "en";

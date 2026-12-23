@@ -192,10 +192,10 @@ function generateOgImage({ localeCode, currentSlug = "", title, subtitle, kicker
 
 function buildPagePath(localeCode, slug = "") {
   if (localeCode === defaultLocale) {
-    return slug ? `/${slug}/` : "/";
+    return slug ? `/${slug}` : "/";
   }
 
-  return slug ? `/${localeCode}/${slug}/` : `/${localeCode}/`;
+  return slug ? `/${localeCode}/${slug}` : `/${localeCode}`;
 }
 
 function buildOutputPath(localeCode, slug = "") {

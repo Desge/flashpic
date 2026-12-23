@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://flashpic.top/sitemap.xml
+Sitemap: https://www.flashpic.top/sitemap.xml
